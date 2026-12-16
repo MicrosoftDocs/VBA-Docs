@@ -40,7 +40,7 @@ End With
 
 ## See also
 
-- [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-and-reports.md)
+- [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-reports.md)
 - [Form.Zoom property](Access.Form.Zoom.md)
 
 [!include[Support and feedback](~/includes/feedback-boilerplate.md)]

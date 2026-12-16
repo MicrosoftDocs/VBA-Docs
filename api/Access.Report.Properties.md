@@ -29,7 +29,7 @@ The **Properties** collection object is the collection of all the properties rel
 
 The first member object in the collection has an index value of 0, and the total number of member objects in the collection is the value of the **Properties** collection's **Count** property minus 1.
 
-For example, access the runtime **[Zoom](Access.Report.Zoom.md)** property by using `Properties("Zoom").Value`. For complete examples, see [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-and-reports.md).
+For example, access the runtime **[Zoom](Access.Report.Zoom.md)** property by using `Properties("Zoom").Value`. For complete examples, see [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-reports.md).
 
 
 ## Example

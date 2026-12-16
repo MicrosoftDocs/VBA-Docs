@@ -127,7 +127,7 @@
 ##### [Suspend code execution until a pop-up form is closed](../access/Concepts/Forms-Design/suspend-code-execution-until-a-pop-up-form-is-closed.md)
 ##### [Synchronize two combo boxes on a form](../access/Concepts/Forms-Design/synchronize-two-combo-boxes-on-a-form.md)
 ##### [Use date and time criteria from a control on a form](../access/Concepts/Forms-Design/use-date-and-time-criteria-from-a-control-on-a-form.md)
-##### [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-and-reports.md)
+##### [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-reports.md)
 #### Forms - user input
 ##### [Add a value to a bound combo box](../access/Concepts/Forms/add-a-value-to-a-bound-combo-box.md)
 ##### [Determine whether the current record is a new record in a form](../access/Concepts/Forms/determine-whether-the-current-record-is-a-new-record-in-a-form.md)
