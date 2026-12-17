@@ -334,6 +334,7 @@ End Sub
 - [WindowLeft](Access.Report.WindowLeft.md)
 - [WindowTop](Access.Report.WindowTop.md)
 - [WindowWidth](Access.Report.WindowWidth.md)
+- [Zoom](Access.Report.Zoom.md)
 
 
 

@@ -33,6 +33,8 @@ Use this property to refer to an active datasheet together with one of its prope
 TopRow = Screen.ActiveDatasheet.SelTop
 ```
 
+You can also read or set the active datasheet's runtime **[Zoom](Access.Form.Zoom.md)** property by using `Screen.ActiveDatasheet.Properties("Zoom").Value`. For an example that opens and selects a table before setting its zoom, see [Zoom forms, tables, and reports by using VBA in Access](../access/Concepts/Forms-Design/zoom-forms-tables-reports.md).
+
 
 ## Example
 
